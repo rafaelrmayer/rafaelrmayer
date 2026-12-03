@@ -10,6 +10,14 @@ Sou desenvolvedor de software, pesquisador independente e autor. Desenvolvo apli
 
 ---
 
+## Experimente os projetos
+
+| Projeto | O que experimentar | Links |
+| --- | --- | --- |
+| **Jornada de Bia** | Monte uma frase com cartões e ouça a mensagem. | [Aplicativo](https://rafaelrmayer.github.io/jornada-de-Bia_Sakura_V_9.1/) · [Código](https://github.com/rafaelrmayer/jornada-de-Bia_Sakura_V_9.1) · [Estudo de caso](https://rafaelrmayer.github.io/#estudo-jornada) |
+| **Pequenas Girafas** | Monte uma palavra com letras móveis por toque ou arraste. | [Demonstração](https://pequenas-girafas.onrender.com/) · [Código e licença](https://github.com/rafaelrmayer/pequenas-girafas) |
+| **Neural API** | Mude o contexto e observe a ordem das sugestões. | [Demonstração](https://rafaelrmayer.github.io/#neural-api) · [Código](https://github.com/rafaelrmayer/neural-api) |
+
 ## Projetos independentes, um propósito comum
 
 ![Mapa dos projetos em torno da neurodiversidade: Jornada de Bia — comunicar; Pequenas Girafas — aprender; Sensory Load — acessibilidade; Rede Girassol — cuidar; Non Verbal — compreender.](assets/mapa-projetos.png)
