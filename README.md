@@ -2,9 +2,7 @@
 
 ### Inteligência Artificial | Desenvolvimento de Software | Tecnologia Assistiva | Neurodiversidade
 
-Sou **Rafael Ricardo Mayer**, desenvolvedor de software, pesquisador independente e autor. Trabalho com inteligência artificial aplicada, acessibilidade digital e tecnologia assistiva.
-
-Desenvolvo aplicativos e APIs que apoiam a comunicação e a autonomia de pessoas neurodivergentes, especialmente pessoas autistas.
+Sou desenvolvedor de software, pesquisador independente e autor. Desenvolvo aplicativos e APIs de inteligência artificial aplicada, acessibilidade e tecnologia assistiva para apoiar a comunicação, a aprendizagem e a autonomia de pessoas neurodivergentes.
 
 📍 Curitiba, Paraná, Brasil
 
@@ -50,7 +48,15 @@ As sugestões de atividades usam regras e um grafo semântico local. O progresso
 
 A API explora como redes neurais podem ordenar sugestões de cartões de comunicação a partir do contexto. Na demonstração, você pode mudar o período do dia e a última atividade escolhida para ver como a ordem dos cartões muda. O modelo foi treinado com dados sintéticos e roda no navegador.
 
-🔗 [Experimentar a demonstração](https://rafaelrmayer.github.io/#neural-api) · [Ver repositório](https://github.com/rafaelrmayer/neural-api)
+🔗 [Experimentar a demonstração](https://rafaelrmayer.github.io/#neural-api) · [Acessar no RapidAPI](https://rapidapi.com/RafaelMayer/api/neural-api) · [Ver repositório](https://github.com/rafaelrmayer/neural-api)
+
+### Nonverbal API
+
+**Python | FastAPI | MediaPipe | WebAssembly**
+
+Laboratório experimental de sinais observáveis do corpo, das mãos e do rosto, além de medidas acústicas de amostras WAV. O espelho e os vídeos locais são processados no navegador. Fotos e áudios são enviados à API após ação explícita de análise.
+
+[Experimentar a demonstração](https://nonverbal-api.onrender.com/) · [Documentação](https://nonverbal-api.onrender.com/docs) · [Ver código](https://github.com/rafaelrmayer/nonverbal-api)
 
 ### 🌿 Sensory Load API
 
@@ -58,7 +64,7 @@ A API explora como redes neurais podem ordenar sugestões de cartões de comunic
 
 API experimental para estimar a carga sensorial de ambientes, considerando ruído, iluminação, densidade de pessoas, imprevisibilidade e dificuldade de recuperação sensorial.
 
-Na demonstração web, você pode escolher um ambiente e um horário, consultar os cinco fatores e acompanhar como a carga sensorial varia ao longo do dia. A interface usa dados fictícios, permite comparar dois cenários e simular os cinco fatores sem salvar avaliações. Publicação no RapidAPI e testes de encaminhamento confirmados pelo responsável em 27/11/2026.
+Na demonstração web, você pode escolher um ambiente e um horário, consultar os cinco fatores e acompanhar como a carga sensorial varia ao longo do dia. A interface usa dados fictícios, permite comparar dois cenários e simular os cinco fatores sem salvar avaliações.
 
 Os dados e parâmetros atuais são demonstrativos e ainda não foram validados cientificamente.
 
@@ -68,11 +74,9 @@ Os dados e parâmetros atuais são demonstrativos e ainda não foram validados c
 
 **TypeScript | Cloudflare Workers | Dados de Saúde**
 
-API para organização e consulta de informações sobre estabelecimentos e serviços de saúde.
+Painel público e API para consultar serviços de saúde, reabilitação e atendimento a pessoas autistas. A cobertura inicial é parcial em Curitiba, com fontes e datas. A importação de dados da ANS e a atualização mensal automatizada estão planejadas.
 
-O projeto prevê integração com fontes oficiais, incluindo CNES e ANS, respeitando a procedência e os limites dos dados.
-
-🔗 [Conhecer a Rede Girassol API](https://github.com/rafaelrmayer/Rede_Girassol_API_V_1)
+[Consultar o painel](https://rede-girassol-api-v-1.rafael10mayer.workers.dev/) · [Documentação](https://rede-girassol-api-v-1.rafael10mayer.workers.dev/docs) · [Ver código](https://github.com/rafaelrmayer/Rede_Girassol_API_V_1)
 
 ### 🖋️ INK Bia Cerisier
 
@@ -152,16 +156,6 @@ Publicação de Rafael Ricardo Mayer sobre inteligência artificial e astronomia
 
 ---
 
-## 🌱 Tecnologia com propósito
-
-> Não quero apenas deixar um legado de tecnologia para minha filha. Quero ajudar a construir o mundo em que ela vai viver e contribuir para que esse mundo também seja melhor para outras pessoas.
-
-Esse propósito conecta meus projetos e orienta minha forma de pesquisar, desenvolver e aprender.
-
-Acredito em uma tecnologia centrada nas pessoas, construída com responsabilidade, acessibilidade, respeito às diferenças e compromisso com a autonomia de quem a utiliza.
-
----
-
 ## 📬 Contato e redes sociais
 
 Estou aberto a conversas, trocas de conhecimento e colaborações relacionadas a inteligência artificial, desenvolvimento de software, pesquisa, acessibilidade, neurodiversidade e tecnologia assistiva.
@@ -169,8 +163,6 @@ Estou aberto a conversas, trocas de conhecimento e colaborações relacionadas a
 - 💼 **LinkedIn:** [Rafael Ricardo Mayer](https://www.linkedin.com/in/rafael-ricardo-mayer-478647a4/)
 - 💻 **GitHub:** [github.com/rafaelrmayer](https://github.com/rafaelrmayer)
 - 📸 **Instagram:** [@rafael_rmayer](https://www.instagram.com/rafael_rmayer/)
-- 📚 **Livro na Amazon:** [Redes Neurais Artificiais e Comunicação Personalizada](https://www.amazon.com.br/dp/B0HMPHYPT6)
-- 📚 **Livro na Amazon:** [Cosmos Algorítmico](https://www.amazon.com.br/dp/B0HRRX3TMY)
 
 ---
 
