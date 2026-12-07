@@ -39,6 +39,16 @@ O aplicativo permite montar frases com cartões visuais, ouvir as frases com sí
 
 🔗 [Ver repositório da Jornada de Bia](https://github.com/rafaelrmayer/jornada-de-Bia_Sakura_V_9.1) · [Experimentar o aplicativo](https://rafaelrmayer.github.io/jornada-de-Bia_Sakura_V_9.1/)
 
+### Sinal de Apoio
+
+**Android · Kotlin · Tecnologia assistiva**
+
+Aplicativo para pedir ajuda durante uma sobrecarga sensorial. O widget **Preciso de ajuda** abre um cartão com orientações para quem está por perto. O app inclui leitura com voz local em português, guia de respiração e ruído marrom.
+
+**Protótipo disponível para teste.** O acionamento na tela bloqueada está em validação em aparelho real.
+
+[Baixar APK de teste](https://github.com/rafaelrmayer/sinal-de-apoio/actions/runs/47901200539) · [Ver repositório](https://github.com/rafaelrmayer/sinal-de-apoio)
+
 ### 🦒 Pequenas Girafas
 
 **Alfabetização inclusiva | Python · FastAPI | JavaScript | Processamento local**
