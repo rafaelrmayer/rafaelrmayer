@@ -6,7 +6,7 @@ Sou desenvolvedor de software, pesquisador independente e autor. Desenvolvo apli
 
 📍 Curitiba, Paraná, Brasil
 
-🌐 **[Meu portfólio e projetos](https://rafaelrmayer.github.io/)**
+🌐 **[Meu portfólio e projetos](https://rafaelrmayer.github.io/)** · **[Artigos no DEV.to](https://dev.to/rafael_rmayer)**
 
 ---
 
