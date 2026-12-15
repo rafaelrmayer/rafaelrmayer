@@ -2,7 +2,9 @@
 
 ### Inteligência Artificial | Desenvolvimento de Software | Tecnologia Assistiva | Neurodiversidade
 
-Sou desenvolvedor de software, pesquisador independente e autor. Desenvolvo aplicativos e APIs de inteligência artificial aplicada, acessibilidade e tecnologia assistiva para apoiar a comunicação, a aprendizagem e a autonomia de pessoas neurodivergentes.
+Sou desenvolvedor de software, pesquisador independente e autor. Investigo como a IA pode sugerir cartões e palavras sem tirar de quem usa a ferramenta a liberdade de escolher.
+
+**English** · Independent applied AI researcher and software developer working on augmentative and alternative communication (AAC) and accessible literacy tools. [Portfolio in English](https://rafaelrmayer.github.io/en/)
 
 📍 Curitiba, Paraná, Brasil
 
@@ -14,10 +16,10 @@ Sou desenvolvedor de software, pesquisador independente e autor. Desenvolvo apli
 
 | Projeto | O que experimentar | Links |
 | --- | --- | --- |
-| **Jornada de Bia** | Monte uma frase com cartões e ouça a mensagem. | [Aplicativo](https://rafaelrmayer.github.io/jornada-de-Bia_Sakura_V_9.1/) · [Código](https://github.com/rafaelrmayer/jornada-de-Bia_Sakura_V_9.1) · [Estudo de caso](https://rafaelrmayer.github.io/#estudo-jornada) |
+| **Jornada de Bia** | Monte uma frase com cartões e ouça a mensagem. | [Aplicativo](https://rafaelrmayer.github.io/jornada-de-Bia_Sakura_V_9.1/) · [Código](https://github.com/rafaelrmayer/jornada-de-Bia_Sakura_V_9.1) · [Como começou a Jornada de Bia](https://dev.to/rafael_rmayer/omo-comecou-a-jornada-de-bia-4dh6) |
 | **Pequenas Girafas** | Monte uma palavra com letras móveis por toque ou arraste. | [Demonstração](https://pequenas-girafas.onrender.com/) · [Código e licença](https://github.com/rafaelrmayer/pequenas-girafas) |
-| **Neural API** | Mude o contexto e observe a ordem das sugestões. | [Demonstração](https://rafaelrmayer.github.io/#neural-api) · [Código](https://github.com/rafaelrmayer/neural-api) |
-| **Sinal de Apoio** | Abra o cartão de ajuda e teste a leitura offline no Android. | [APK de teste](https://github.com/rafaelrmayer/sinal-de-apoio/actions/runs/47901200539) · [Código](https://github.com/rafaelrmayer/sinal-de-apoio) · [Portfólio](https://rafaelrmayer.github.io/#sinal-de-apoio) |
+| **Neural API** | Consulte um exemplo de ordenação com Random Forest. | [Contrato e exemplo](https://github.com/rafaelrmayer/neural-api/blob/main/RANDOM_FOREST_API.md) · [Código](https://github.com/rafaelrmayer/neural-api) |
+| **Sinal de Apoio** | Abra o cartão de ajuda e teste a leitura offline no Android. | [Ver compilação de teste no GitHub Actions](https://github.com/rafaelrmayer/sinal-de-apoio/actions/runs/47901200539) · [Código](https://github.com/rafaelrmayer/sinal-de-apoio) · [Portfólio](https://rafaelrmayer.github.io/#sinal-de-apoio) |
 
 ## Projetos independentes, um propósito comum
 
@@ -39,6 +41,8 @@ O aplicativo permite montar frases com cartões visuais, ouvir as frases com sí
 
 🔗 [Ver repositório da Jornada de Bia](https://github.com/rafaelrmayer/jornada-de-Bia_Sakura_V_9.1) · [Experimentar o aplicativo](https://rafaelrmayer.github.io/jornada-de-Bia_Sakura_V_9.1/)
 
+[PolyForm Noncommercial 1.0.0](https://github.com/rafaelrmayer/jornada-de-Bia_Sakura_V_9.1/blob/main/LICENSE) para código e materiais próprios. Componentes de terceiros mantêm suas condições.
+
 ### Sinal de Apoio
 
 **Android · Kotlin · Tecnologia assistiva**
@@ -47,7 +51,7 @@ Aplicativo para pedir ajuda durante uma sobrecarga sensorial. O widget **Preciso
 
 **Protótipo disponível para teste.** O acionamento na tela bloqueada está em validação em aparelho real.
 
-[Baixar APK de teste](https://github.com/rafaelrmayer/sinal-de-apoio/actions/runs/47901200539) · [Ver repositório](https://github.com/rafaelrmayer/sinal-de-apoio)
+[Ver compilação de teste no GitHub Actions](https://github.com/rafaelrmayer/sinal-de-apoio/actions/runs/47901200539) · [Ver repositório](https://github.com/rafaelrmayer/sinal-de-apoio)
 
 ### 🦒 Pequenas Girafas
 
@@ -61,13 +65,15 @@ As sugestões de atividades usam regras e um grafo semântico local. O progresso
 
 🔗 [Experimentar Pequenas Girafas](https://pequenas-girafas.onrender.com/) · [Ver repositório e licença](https://github.com/rafaelrmayer/pequenas-girafas)
 
+[Como funcionam as sugestões locais no Pequenas Girafas · DEV](https://dev.to/rafael_rmayer/como-fiz-o-pequenas-girafas-sugerir-palavras-sem-enviar-o-progresso-ao-servidor-2mk4)
+
 ### 🧠 Neural API
 
 **Python | PyTorch | FastAPI**
 
-A API explora como redes neurais podem ordenar sugestões de cartões de comunicação a partir do contexto. Na demonstração, você pode mudar o período do dia e a última atividade escolhida para ver como a ordem dos cartões muda. O modelo foi treinado com dados sintéticos e roda no navegador.
+A Neural API explora a ordenação de cartões com redes neurais e Random Forest. Os exemplos usam dados sintéticos e não têm validação clínica.
 
-🔗 [Experimentar a demonstração](https://rafaelrmayer.github.io/#neural-api) · [Acessar no RapidAPI](https://rapidapi.com/RafaelMayer/api/neural-api) · [Ver repositório](https://github.com/rafaelrmayer/neural-api)
+🔗 [Contrato e exemplo](https://github.com/rafaelrmayer/neural-api/blob/main/RANDOM_FOREST_API.md) · [Acessar no RapidAPI](https://rapidapi.com/RafaelMayer/api/neural-api) · [Ver repositório](https://github.com/rafaelrmayer/neural-api)
 
 ### Nonverbal API
 
@@ -81,19 +87,21 @@ Laboratório experimental de sinais observáveis do corpo, das mãos e do rosto,
 
 **Python | FastAPI | Análise de Dados | Acessibilidade**
 
-API experimental para estimar a carga sensorial de ambientes, considerando ruído, iluminação, densidade de pessoas, imprevisibilidade e dificuldade de recuperação sensorial.
+O catálogo reúne informações com fontes sobre locais reais, sem medições sensoriais. A comparação por horário e a simulação de cinco fatores usam ambientes fictícios e pesos experimentais, sem validação científica ou recomendação individual.
 
-Na demonstração web, você pode escolher um ambiente e um horário, consultar os cinco fatores e acompanhar como a carga sensorial varia ao longo do dia. A interface usa dados fictícios, permite comparar dois cenários e simular os cinco fatores sem salvar avaliações.
+🔗 [Experimentar a demonstração](https://sensory-load-api.onrender.com/) · [Acessar no RapidAPI](https://rapidapi.com/RafaelMayer/api/sensory-load-api) · [Documentação](https://sensory-load-api.onrender.com/docs)
 
-Os dados e parâmetros atuais são demonstrativos e ainda não foram validados cientificamente.
+### Mapa da Consulta
 
-🔗 [Experimentar a demonstração](https://sensory-load-api.onrender.com/) · [Acessar no RapidAPI](https://rapidapi.com/RafaelMayer/api/sensory-load-api) · [Documentação](https://sensory-load-api.onrender.com/docs) · [Ver código](https://github.com/rafaelrmayer/sensory-load-api)
+O extrator local reproduziu os 22 eventos esperados nos 14 relatos sintéticos usados durante o desenvolvimento. Esse teste de regressão permite conferir alterações no código. A avaliação com IA ainda está pendente.
+
+[Protocolo de avaliação](https://github.com/rafaelrmayer/mapa-da-consulta/blob/main/avaliacao.md) · [Repositório](https://github.com/rafaelrmayer/mapa-da-consulta)
 
 ### 🌻 Rede Girassol API
 
 **TypeScript | Cloudflare Workers | Dados de Saúde**
 
-Painel público e API para consultar serviços de saúde, reabilitação e atendimento a pessoas autistas. A cobertura inicial é parcial em Curitiba, com fontes e datas. A importação de dados da ANS e a atualização mensal automatizada estão planejadas.
+Painel público e API para consultar serviços de saúde, reabilitação e atendimento a pessoas autistas. A cobertura inicial é parcial em Curitiba, com fontes e datas. A consulta às operadoras da ANS depende da validação da carga inicial. O catálogo de planos está pausado.
 
 [Consultar o painel](https://rede-girassol-api-v-1.rafael10mayer.workers.dev/) · [Documentação](https://rede-girassol-api-v-1.rafael10mayer.workers.dev/docs) · [Ver código](https://github.com/rafaelrmayer/Rede_Girassol_API_V_1)
 
