@@ -12,14 +12,64 @@ Sou desenvolvedor de software, pesquisador independente e autor. Investigo como 
 
 ---
 
-## Experimente os projetos
+## Seis projetos em destaque
+
+[Pesquisa aplicada e estudos de caso](https://rafaelrmayer.github.io/#pesquisa) · [Research in English](https://rafaelrmayer.github.io/en/#pesquisa) · [Recherche en français](https://rafaelrmayer.github.io/fr/#pesquisa)
 
 | Projeto | O que experimentar | Links |
 | --- | --- | --- |
-| **Jornada de Bia** | Monte uma frase com cartões e ouça a mensagem. | [Aplicativo](https://rafaelrmayer.github.io/jornada-de-Bia_Sakura_V_9.1/) · [Código](https://github.com/rafaelrmayer/jornada-de-Bia_Sakura_V_9.1) · [Como começou a Jornada de Bia](https://dev.to/rafael_rmayer/omo-comecou-a-jornada-de-bia-4dh6) |
+| **Jornada de Bia** | Monte uma frase com cartões e ouça a mensagem na Sakura 9.1. | [Aplicativo](https://rafaelrmayer.github.io/jornada-de-Bia_Sakura_V_9.1/) · [Código](https://github.com/rafaelrmayer/jornada-de-Bia_Sakura_V_9.1) · [Como começou a Jornada de Bia](https://dev.to/rafael_rmayer/omo-comecou-a-jornada-de-bia-4dh6) |
 | **Pequenas Girafas** | Monte uma palavra com letras móveis por toque ou arraste. | [Demonstração](https://pequenas-girafas.onrender.com/) · [Código e licença](https://github.com/rafaelrmayer/pequenas-girafas) |
 | **Neural API** | Consulte um exemplo de ordenação com Random Forest. | [Contrato e exemplo](https://github.com/rafaelrmayer/neural-api/blob/main/RANDOM_FOREST_API.md) · [Código](https://github.com/rafaelrmayer/neural-api) |
+| **Mapa da Consulta** | Confira o teste de regressão com 14 relatos sintéticos e 22 eventos. | [Protocolo](https://github.com/rafaelrmayer/mapa-da-consulta/blob/main/avaliacao.md) · [Código](https://github.com/rafaelrmayer/mapa-da-consulta) |
+| **Nonverbal API** | Explore medidas observáveis de movimento e áudio, sem atribuir emoções. | [Laboratório](https://nonverbal-api.onrender.com/) · [Código](https://github.com/rafaelrmayer/nonverbal-api) |
 | **Sinal de Apoio** | Abra o cartão de ajuda e teste a leitura offline no Android. | [Ver compilação de teste no GitHub Actions](https://github.com/rafaelrmayer/sinal-de-apoio/actions/runs/47901200539) · [Código](https://github.com/rafaelrmayer/sinal-de-apoio) · [Portfólio](https://rafaelrmayer.github.io/#sinal-de-apoio) |
+
+<details>
+<summary>Jornada de Bia · índice de outras versões</summary>
+
+Para usar o aplicativo, comece pela [Sakura 9.1](https://github.com/rafaelrmayer/jornada-de-Bia_Sakura_V_9.1), a versão indicada no portfólio. Os demais repositórios estão agrupados por nome para consulta. A numeração de cada série segue sua própria sequência.
+
+**Série Sakura**
+
+- [Jornada_de_Bia_Sakura_V.1.1](https://github.com/rafaelrmayer/Jornada_de_Bia_Sakura_V.1.1)
+- [Jornada_de_Bia_Sakura_V.1.1.1](https://github.com/rafaelrmayer/Jornada_de_Bia_Sakura_V.1.1.1)
+- [Jornada_de_Bia_Sakura_V.1.2](https://github.com/rafaelrmayer/Jornada_de_Bia_Sakura_V.1.2)
+- [Jornada_de_Bia_Sakura_V.1.2.1](https://github.com/rafaelrmayer/Jornada_de_Bia_Sakura_V.1.2.1)
+- [Jornada_de_Bia_Sakura_V.1.4.1](https://github.com/rafaelrmayer/Jornada_de_Bia_Sakura_V.1.4.1)
+- [jornada-de-Bia_Sakura_1](https://github.com/rafaelrmayer/jornada-de-Bia_Sakura_1)
+- [jornada-de-Bia_Sakura_V_9](https://github.com/rafaelrmayer/jornada-de-Bia_Sakura_V_9)
+- [jornada-de-Bia_Sakura_V.1.5](https://github.com/rafaelrmayer/jornada-de-Bia_Sakura_V.1.5)
+
+**Demais versões**
+
+- [jornada-de-Bia](https://github.com/rafaelrmayer/jornada-de-Bia)
+- [jornada-de-Bia_v2](https://github.com/rafaelrmayer/jornada-de-Bia_v2)
+- [jornada-de-Bia_v3](https://github.com/rafaelrmayer/jornada-de-Bia_v3)
+- [jornada-de-Bia_v4](https://github.com/rafaelrmayer/jornada-de-Bia_v4)
+- [jornada-de-Bia_v5](https://github.com/rafaelrmayer/jornada-de-Bia_v5)
+- [jornada-de-Bia_v6](https://github.com/rafaelrmayer/jornada-de-Bia_v6)
+- [jornada-de-Bia_v7](https://github.com/rafaelrmayer/jornada-de-Bia_v7)
+- [jornada-de-Bia_v8](https://github.com/rafaelrmayer/jornada-de-Bia_v8)
+- [jornada-de-Bia_v19](https://github.com/rafaelrmayer/jornada-de-Bia_v19)
+- [jornada-de-Bia_v19_3](https://github.com/rafaelrmayer/jornada-de-Bia_v19_3)
+- [jornada-de-Bia_v19_4](https://github.com/rafaelrmayer/jornada-de-Bia_v19_4)
+- [jornada-de-Bia_v19_v5](https://github.com/rafaelrmayer/jornada-de-Bia_v19_v5)
+- [jornada-de-Bia_v19.1](https://github.com/rafaelrmayer/jornada-de-Bia_v19.1)
+- [jornada-de-Bia_v19.2](https://github.com/rafaelrmayer/jornada-de-Bia_v19.2)
+- [jornada-de-Bia_v30](https://github.com/rafaelrmayer/jornada-de-Bia_v30)
+- [jornada-de-Bia_v30_2](https://github.com/rafaelrmayer/jornada-de-Bia_v30_2)
+- [jornada-de-Bia_v31](https://github.com/rafaelrmayer/jornada-de-Bia_v31)
+- [jornada-de-Bia_v31_1](https://github.com/rafaelrmayer/jornada-de-Bia_v31_1)
+- [jornada-de-Bia_v31_1_1](https://github.com/rafaelrmayer/jornada-de-Bia_v31_1_1)
+- [jornada-de-Bia_v31_1_2](https://github.com/rafaelrmayer/jornada-de-Bia_v31_1_2)
+- [jornada-de-Bia_v31_1_3](https://github.com/rafaelrmayer/jornada-de-Bia_v31_1_3)
+- [jornada-de-Bia_v34](https://github.com/rafaelrmayer/jornada-de-Bia_v34)
+- [jornada-de-Bia_v34_1](https://github.com/rafaelrmayer/jornada-de-Bia_v34_1)
+- [jornada-de-Bia_v37_1](https://github.com/rafaelrmayer/jornada-de-Bia_v37_1)
+- [jornada-de-Bia_v38](https://github.com/rafaelrmayer/jornada-de-Bia_v38)
+
+</details>
 
 ## Projetos independentes, um propósito comum
 
