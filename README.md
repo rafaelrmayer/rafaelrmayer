@@ -12,6 +12,12 @@ Sou desenvolvedor de software, pesquisador independente e autor. Investigo como 
 
 ---
 
+## Pequenas Jornadas — Tecnologia, educação e inclusão
+
+Iniciativa independente que reúne projetos sociais gratuitos de comunicação assistiva e alfabetização inclusiva, inicialmente A Jornada de Bia e Pequenas Girafas. O portal apresenta pesquisa, acessibilidade, privacidade, documentação e possibilidades de colaboração em português, inglês e francês. Sem publicidade ou monetização de dados.
+
+[Conheça o portal](https://rafaelrmayer.github.io/pequenas-jornadas/) · [English](https://rafaelrmayer.github.io/pequenas-jornadas/en/) · [Français](https://rafaelrmayer.github.io/pequenas-jornadas/fr/) · [Repositório](https://github.com/rafaelrmayer/pequenas-jornadas)
+
 ## Seis projetos em destaque
 
 [Pesquisa aplicada e estudos de caso](https://rafaelrmayer.github.io/#pesquisa) · [Research in English](https://rafaelrmayer.github.io/en/#pesquisa) · [Recherche en français](https://rafaelrmayer.github.io/fr/#pesquisa)
